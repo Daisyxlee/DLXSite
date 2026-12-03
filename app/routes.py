@@ -95,3 +95,8 @@ def contact():
         return redirect(url_for("main.contact"))
 
     return render_template("contact.html", active_page="contact")
+
+@bp.route("/whatsapp")
+def whatsapp():
+    """Redirect to DLX Solution on WhatsApp."""
+    return redirect("https://wa.me/16268724711", code=302)
