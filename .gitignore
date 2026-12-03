@@ -4,6 +4,7 @@
 .env.*.local
 venv/
 .venv/
+.tools/
 env/
 
 # Python

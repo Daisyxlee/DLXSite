@@ -1,7 +1,8 @@
 """Route handlers for DLX Solution website."""
 import re
+from pathlib import Path
 
-from flask import Blueprint, current_app, flash, redirect, render_template, request, url_for
+from flask import Blueprint, current_app, flash, redirect, render_template, request, send_from_directory, url_for
 
 from app.config import DEFAULT_LANG, SUPPORTED_LANGS
 from app.services.email import send_contact_email
@@ -9,6 +10,8 @@ from app.services.email import send_contact_email
 bp = Blueprint("main", __name__, template_folder="templates")
 
 EMAIL_RE = re.compile(r"^[^@]+@[^@]+\.[^@]+$")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+GOOGLE_SITE_VERIFICATION_FILE = "google8d1bdd1d66265dc4.html"
 
 
 def get_lang():
@@ -37,6 +40,19 @@ def set_lang_cookie(response):
 @bp.route("/")
 def home():
     return render_template("home.html", active_page="home")
+
+
+@bp.route(f"/{GOOGLE_SITE_VERIFICATION_FILE}")
+def google_site_verification():
+    """Serve Google Search Console HTML verification file at site root."""
+    verification_path = ROOT_DIR / GOOGLE_SITE_VERIFICATION_FILE
+    if verification_path.is_file():
+        return send_from_directory(ROOT_DIR, GOOGLE_SITE_VERIFICATION_FILE)
+    # Fallback so deploy still works if the file wasn't packaged onto the host.
+    return current_app.response_class(
+        "google-site-verification: google8d1bdd1d66265dc4.html\n",
+        mimetype="text/html",
+    )
 
 
 @bp.route("/about")

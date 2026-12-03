@@ -19,6 +19,13 @@ def test_home_page(client):
     assert rv.status_code == 200
 
 
+def test_google_site_verification(client):
+    """Google Search Console verification file is served at site root."""
+    rv = client.get("/google8d1bdd1d66265dc4.html")
+    assert rv.status_code == 200
+    assert b"google-site-verification: google8d1bdd1d66265dc4.html" in rv.data
+
+
 def test_about_page(client):
     """About page returns 200."""
     rv = client.get("/about")
