@@ -14,8 +14,7 @@ SOCIAL_LINKS = [
 ]
 
 
-def get_config()
-:
+def get_config():
     """Return Flask config dict from environment."""
     debug = os.environ.get("FLASK_DEBUG", "0") == "1"
     return {
