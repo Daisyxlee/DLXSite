@@ -99,4 +99,4 @@ def contact():
 @bp.route("/whatsapp")
 def whatsapp():
     """Redirect to DLX Solution on WhatsApp."""
-    return redirect("https://wa.me/16268724711", code=302)
+    return redirect("https://call.whatsapp.com/voice/zeAuG0dm0rDw7jUcqvZitO", code=302)
