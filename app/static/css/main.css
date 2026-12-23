@@ -287,7 +287,9 @@ body.has-promo-banner {
 }
 
 .flash-error,
-.flash-send_error {
+.flash-send_error,
+.flash-too_fast,
+.flash-rate_limit {
   background: rgba(239, 68, 68, 0.1);
   color: #b91c1c;
   border: 1px solid rgba(239, 68, 68, 0.25);
@@ -938,6 +940,15 @@ body.has-promo-banner {
 
 .contact-form .form-group {
   margin-bottom: 20px;
+}
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .contact-form label {

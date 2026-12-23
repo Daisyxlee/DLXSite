@@ -76,11 +76,11 @@
   },
   "about": {
     "title": "À propos de DLX Solution LLC",
-    "subtitle": "Design. Lead. Transform. | 德立新集团",
+    "subtitle": "Design. Lead. Transform.",
     "intro": "DLX collabore avec des entreprises à forte intensité opérationnelle pour moderniser les flux de travail, réduire les frictions manuelles et libérer l'efficacité grâce à une transformation des processus pratique et pilotée par l'IA.",
     "founder_title": "Fondatrice et PDG",
     "founder_name": "Daisy Lee",
-    "founder_role": "Fondatrice et PDG, DLX Solution LLC | 德立新集团",
+    "founder_role": "Fondatrice et PDG, DLX Solution LLC",
     "founder_bio": "Daisy Lee a fondé DLX Solution LLC avec la vision de connecter des solutions opérationnelles innovantes pilotées par l'IA avec des entreprises recherchant une croissance mesurable. Sous sa direction, DLX est devenue un partenaire de confiance pour les organisations naviguant la modernisation intelligente des entreprises."
   },
   "services": {
@@ -111,6 +111,8 @@
     "submit": "Envoyer le message",
     "success": "Merci ! Votre message a été envoyé. Nous répondrons bientôt.",
     "error": "Veuillez remplir tous les champs obligatoires.",
+    "too_fast": "Veuillez patienter quelques secondes, puis renvoyer votre message.",
+    "rate_limit": "Trop de messages ont été envoyés depuis cette connexion. Veuillez patienter quelques minutes et réessayer.",
     "send_error": "Impossible d'envoyer votre message. Veuillez réessayer ou nous contacter directement.",
     "email_value": "support.dlx@dlxsolution.com",
     "location_label": "Localisation",
@@ -118,7 +120,7 @@
     "message": "Contactez-nous pour des consultations, partenariats ou demandes générales. Notre équipe répondra rapidement."
   },
   "footer": {
-    "company": "DLX Solution LLC | 德立新集团",
+    "company": "DLX Solution LLC",
     "tagline": "Design. Lead. Transform.",
     "copyright": "© {year} DLX Solution LLC. Tous droits réservés."
   },

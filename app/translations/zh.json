@@ -76,11 +76,11 @@
   },
   "about": {
     "title": "關於德立新集團",
-    "subtitle": "Design. Lead. Transform. | 德立新集团",
+    "subtitle": "Design. Lead. Transform.",
     "intro": "DLX 與營運密集型的企業合作，透過實務且 AI 驅動的流程轉型，現代化工作流程、減少手動摩擦，並釋放效率。",
     "founder_title": "創辦人暨執行長",
     "founder_name": "Daisy Lee",
-    "founder_role": "創辦人暨執行長，DLX Solution LLC | 德立新集團",
+    "founder_role": "創辦人暨執行長，DLX Solution LLC",
     "founder_bio": "Daisy Lee 創辦 DLX Solution LLC，立志將 AI 驅動的營運解決方案與追求可衡量成長的企業連結。在她的領導下，DLX 已成為企業進行智能現代化轉型的信賴夥伴。"
   },
   "services": {
@@ -111,6 +111,8 @@
     "submit": "送出訊息",
     "success": "感謝您！您的訊息已送出，我們將儘快回覆。",
     "error": "請填寫所有必填欄位。",
+    "too_fast": "請稍候幾秒後再送出訊息。",
+    "rate_limit": "此連線送出次數過多，請稍候幾分鐘後再試。",
     "send_error": "無法送出您的訊息，請重試或直接寄信給我們。",
     "email_value": "support.dlx@dlxsolution.com",
     "location_label": "地點",
@@ -118,7 +120,7 @@
     "message": "歡迎洽詢諮詢、合作或一般問題。我們的團隊將盡速回覆。"
   },
   "footer": {
-    "company": "DLX Solution LLC | 德立新集團",
+    "company": "DLX Solution LLC",
     "tagline": "Design. Lead. Transform.",
     "copyright": "© {year} DLX Solution LLC. 版權所有。"
   },

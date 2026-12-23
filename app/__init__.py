@@ -24,6 +24,10 @@ def create_app():
     """Create and configure the Flask application."""
     app = Flask(__name__)
     app.config.update(get_config())
+    app.config.setdefault("CONTACT_MIN_FILL_SECONDS", 3)
+    app.config.setdefault("CONTACT_MAX_FORM_AGE_SECONDS", 2 * 60 * 60)
+    app.config.setdefault("CONTACT_RATE_LIMIT", 5)
+    app.config.setdefault("CONTACT_RATE_WINDOW_SECONDS", 15 * 60)
     load_translations()
 
     @app.context_processor
